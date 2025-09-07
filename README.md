@@ -4,5 +4,5 @@ Day 1 Checklist
 - [x] ESLint + Prettier configured.
 - [x] `strict` TS + extra safety flags on.
 - [x] 3 TS katas + tests pass.
-- [ ] Basic routes scaffolded.
-- [ ] Committed & pushed.
+- [x] Basic routes scaffolded.
+- [x] Committed & pushed.
